@@ -1,31 +1,37 @@
-# CovidDashboard
-Interactive COVID-19 Dashboard built with Streamlit
-Project Overview
+# 📊 COVID-19 Interactive Dashboard
 
-This is an interactive COVID-19 dashboard built using Python, Streamlit, Pandas, and Plotly. It visualizes daily COVID-19 cases, deaths, and vaccination data for multiple countries over time. The dashboard is fully interactive, allowing users to select countries, filter by date ranges, and download filtered data as a CSV.
+An interactive COVID‑19 dashboard built using **Python**, **Streamlit**, **Pandas**, and **Plotly**.  
+This dashboard lets you explore and visualize global COVID‑19 data (cases, deaths, and vaccinations) for multiple countries over time.
 
-This project is ideal for data science portfolios as it demonstrates data cleaning, visualization, interactivity, and Python web app development.
+🔗 **Live repository:** https://github.com/Dananga22/CovidDashboard
 
-Features
+---
 
-Multi-country selection
+## 🚀 Features
 
-Filter data by date range
+✔️ Multi‑country selection  
+✔️ Date range filter  
+✔️ Daily new cases with 7‑day moving average  
+✔️ Daily new deaths with 7‑day moving average  
+✔️ Total vaccinations over time  
+✔️ Latest metrics at the top  
+✔️ Download filtered data as a CSV file
 
-Display daily new cases and daily new deaths with 7-day moving averages
+---
 
-Display total vaccinations
+## 🛠 Technologies Used
 
-Show latest metrics for selected countries
+- **Python** – programming language  
+- **Pandas** – data processing & manipulation  
+- **Plotly** – interactive visualizations  
+- **Streamlit** – interactive web dashboard
 
-Download filtered data as a CSV
+---
 
-Technologies Used
+## 📥 Installation & Setup
 
-Python – core programming language
+1. **Clone the repository:**
 
-Pandas – data processing and analysis
-
-Plotly – interactive charts
-
-Streamlit – web app for interactive dashboards
+```bash
+git clone https://github.com/Dananga22/CovidDashboard.git
+cd CovidDashboard
